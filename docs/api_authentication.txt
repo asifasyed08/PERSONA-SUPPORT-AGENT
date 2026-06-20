@@ -1,0 +1,12 @@
+API Authentication Failure
+
+Cause:
+Invalid API key
+Expired token
+Missing Authorization header
+
+Resolution:
+1. Verify API key
+2. Regenerate token
+3. Check request headers
+4. Retry request
